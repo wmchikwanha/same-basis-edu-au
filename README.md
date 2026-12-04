@@ -4,7 +4,9 @@ SameBasis helps a teacher record the adjustments a learner receives, the evidenc
 
 **Status:** prototype on synthetic data only. Not production. The current version is framed for Australia's NCCD (Nationally Consistent Collection of Data on School Students with Disability).
 
-**Live demo:** https://same-basis-edu-au.lovable.app
+**Live demo:** [same-basis-edu-au.lovable.app](https://same-basis-edu-au.lovable.app)
+
+**Related publication:** [*Same basis, not a lower bar: design of SameBasis*](https://doi.org/10.5281/zenodo.23413920) (version record: [10.5281/zenodo.23413919](https://doi.org/10.5281/zenodo.23413919))
 
 ## What it covers
 
@@ -16,7 +18,7 @@ SameBasis helps a teacher record the adjustments a learner receives, the evidenc
 
 ## Security note
 
-The Supabase publishable (anon) key in `.env` is intentionally public, as Supabase designs it to be. The service-role key is read from the server environment only and is not in this repository.
+The Supabase publishable (anon) key used by the client is intentionally public, as Supabase designs it to be. Local environment files are excluded from version control; service-role keys must remain in the server environment and must never be committed.
 
 ## Development
 
@@ -31,4 +33,4 @@ npm run dev
 
 ## Author
 
-Walter M. Chikwanha · ORCID [0000-0002-1822-2168](https://orcid.org/0000-0002-1822-2168) · [walter-m-chikwanha.site](http://www.walter-m-chikwanha.site/)
+Walter M. Chikwanha · ORCID [0000-0002-1822-2168](https://orcid.org/0000-0002-1822-2168) · [professional portfolio](https://walter-m-chikwanha-au-professional-resume-portfolio.ai.studio/)
